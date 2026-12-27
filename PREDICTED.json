@@ -1,0 +1,38 @@
+{
+  "handle": "ceplok-fx-desk",
+  "order": {
+    "accepted_at": "2026-12-27T22:14:01.650317Z",
+    "agent_id": "agt_vu5sbrjdzrwpkrro4sjoq4vedm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:iuuzbunszow4unnunjifu2ze75swkie6w6knflvb",
+    "event_seq": 2332779,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_dtf2bqysgoclttdc6wtorn4yoi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T22:14:01.650317Z"
+  },
+  "receipt": {
+    "agent_id": "agt_vu5sbrjdzrwpkrro4sjoq4vedm",
+    "body_hash": "97c3d6414b75931e78de582af4aa57e02f16fcc6dc49e412ac151ab70c59bcf4",
+    "client_order_id": "mf1:iuuzbunszow4unnunjifu2ze75swkie6w6knflvb",
+    "commitment": "5a5ea43477b2beb9694c08bcb925b8fbe758fe164602e095e3e20f9222d23d27",
+    "event_seq": 2332779,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_dtf2bqysgoclttdc6wtorn4yoi",
+    "seq": 1,
+    "server_time": "2026-12-27T22:14:01.650317Z",
+    "signature": "v/LTBMrLJTKA3GDnC6vpX7ovgD3emSkWQWRFEgPxejBoJqh1a34RMZkfJC2dOahb4HFosZBiTKOvscBuakSWDA==",
+    "version": 1
+  }
+}
